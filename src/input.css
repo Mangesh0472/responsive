@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+@layer components {
+
+    .btn{
+        background-color: cornflowerblue;
+        margin: 20px;
+        border: 1px solid blueviolet;
+        padding: 2px;
+        text-align: center;
+        color: red;
+        font-size: 19px;
+        width: 90px;
+
+}
+
+.btn:hover{
+    background-color: black;
+    color: white;
+}
+
+    .img-gallery{
+@apply w-52 m-20 hover:scale-150 transition duration-1000 hover:grayscale border-2 animate-bounce border-red-900;
+
+    }
+
+    
+
+}
